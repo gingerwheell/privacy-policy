@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StealthWall – Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #0e0a0a;
+      color: #e2d8d8;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a0808 0%, #2d0f0f 50%, #1a0808 100%);
+      border-bottom: 1px solid rgba(239,68,68,0.15);
+      padding: 52px 24px 44px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      width: 600px; height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(200,30,30,0.1) 0%, transparent 70%);
+      top: -200px; left: 50%;
+      transform: translateX(-50%);
+      pointer-events: none;
+    }
+
+    .header-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 68px; height: 68px;
+      background: linear-gradient(135deg, #c91c1c, #7f1d1d);
+      border-radius: 18px;
+      margin-bottom: 18px;
+      box-shadow: 0 8px 32px rgba(200,28,28,0.45);
+      position: relative;
+      z-index: 1;
+    }
+
+    .header-icon svg { width: 36px; height: 36px; }
+
+    header h1 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+      position: relative; z-index: 1;
+    }
+
+    header p {
+      font-size: 1rem;
+      color: #a08080;
+      position: relative; z-index: 1;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(239,68,68,0.1);
+      border: 1px solid rgba(239,68,68,0.25);
+      border-radius: 20px;
+      padding: 5px 16px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #ef4444;
+      margin-top: 16px;
+      position: relative; z-index: 1;
+    }
+
+    .badge svg { width: 13px; height: 13px; }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+
+    .card {
+      background: #160c0c;
+      border: 1px solid rgba(239,68,68,0.1);
+      border-radius: 16px;
+      padding: 32px 36px;
+      margin-bottom: 16px;
+      transition: border-color 0.2s;
+    }
+
+    .card:hover {
+      border-color: rgba(239,68,68,0.2);
+    }
+
+    .card:last-child { margin-bottom: 0; }
+
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #f5f0f0;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px; height: 26px;
+      background: rgba(239,68,68,0.12);
+      border: 1px solid rgba(239,68,68,0.2);
+      color: #ef4444;
+      border-radius: 7px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    p {
+      font-size: 0.93rem;
+      color: #8a7070;
+      margin-bottom: 10px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-top: 4px;
+    }
+
+    ul li {
+      font-size: 0.9rem;
+      color: #8a7070;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 9px;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: #ef4444;
+      opacity: 0.4;
+    }
+
+    .highlight-box {
+      background: rgba(34,197,94,0.06);
+      border: 1px solid rgba(34,197,94,0.18);
+      border-radius: 10px;
+      padding: 13px 16px;
+      margin-bottom: 14px;
+      font-size: 0.88rem;
+      color: #4ade80;
+      font-weight: 500;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
+
+    .highlight-box svg {
+      width: 16px; height: 16px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: #22c55e;
+    }
+
+    .zero-box {
+      background: rgba(239,68,68,0.06);
+      border: 1px solid rgba(239,68,68,0.18);
+      border-radius: 10px;
+      padding: 13px 16px;
+      margin-bottom: 14px;
+      font-size: 0.88rem;
+      color: #ef4444;
+      font-weight: 500;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
+
+    .zero-box svg {
+      width: 16px; height: 16px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .perm-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 4px;
+    }
+
+    .perm-table tr {
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+
+    .perm-table tr:last-child { border-bottom: none; }
+
+    .perm-table td {
+      padding: 11px 8px;
+      font-size: 0.88rem;
+      vertical-align: top;
+    }
+
+    .perm-table td:first-child {
+      width: 200px;
+      font-weight: 600;
+      color: #ef4444;
+      font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+      font-size: 0.8rem;
+      padding-top: 13px;
+      white-space: nowrap;
+    }
+
+    .perm-table td:last-child { color: #8a7070; }
+
+    code {
+      background: rgba(239,68,68,0.08);
+      color: #ef4444;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+      font-size: 0.83em;
+    }
+
+    .note-box {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 8px;
+      padding: 11px 14px;
+      margin-top: 12px;
+      font-size: 0.85rem;
+      color: #6a5a5a;
+      font-style: italic;
+    }
+
+    .compliance-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .compliance-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.88rem;
+      color: #8a7070;
+    }
+
+    .compliance-item svg {
+      width: 14px; height: 14px;
+      color: #22c55e;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 0.8rem;
+      color: #4a3a3a;
+      border-top: 1px solid rgba(239,68,68,0.08);
+    }
+
+    footer strong { color: #6a5050; }
+
+    @media (max-width: 600px) {
+      .card { padding: 22px 18px; }
+      header h1 { font-size: 1.65rem; }
+      .perm-table td:first-child { width: 130px; font-size: 0.72rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-icon">
+    <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+      <polyline points="9 12 11 14 15 10"/>
+    </svg>
+  </div>
+  <h1>StealthWall</h1>
+  <p>Your Invisible Shield Against Web Tracking</p>
+  <div class="badge">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    Privacy Policy
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- 1. Overview -->
+  <div class="card">
+    <h2><span class="section-number">1</span>Overview</h2>
+    <p>StealthWall ("the Extension") is a Chrome browser extension that detects and blocks hidden trackers on websites to protect user privacy. The Extension is developed and maintained as an independent open-source project. This Privacy Policy describes what data the Extension accesses, how it is used, and how it is stored.</p>
+  </div>
+
+  <!-- 2. Single Purpose -->
+  <div class="card">
+    <h2><span class="section-number">2</span>Single Purpose</h2>
+    <div class="highlight-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+      The sole purpose of the Extension is to detect and block hidden web trackers.
+    </div>
+    <p>This includes tracking pixels, invisible iframes, fingerprinting scripts, cookie synchronization chains, beacon requests, and hidden elements with external tracking URLs. The Extension does not serve any other purpose.</p>
+  </div>
+
+  <!-- 3. Data Stored Locally -->
+  <div class="card">
+    <h2><span class="section-number">3</span>Data Stored Locally</h2>
+    <div class="highlight-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      All data is stored exclusively in <code>chrome.storage.local</code> on the user's device. No data is ever transmitted to any external server.
+    </div>
+    <p>The Extension stores:</p>
+    <ul>
+      <li><strong style="color:#c0a0a0;">User preferences</strong> — selected language, blocking level (Standard/Strict), badge counter visibility</li>
+      <li><strong style="color:#c0a0a0;">Whitelisted domains</strong> — sites the user has chosen to exclude from tracker blocking, stored as domain names with timestamps</li>
+      <li><strong style="color:#c0a0a0;">Aggregated tracker statistics</strong> — daily counts of blocked trackers by type and domain, retained for 30 days. No individual browsing history is recorded</li>
+      <li><strong style="color:#c0a0a0;">Session tracker logs</strong> — detected trackers for the currently active tab, automatically cleared when the tab is closed</li>
+    </ul>
+  </div>
+
+  <!-- 4. Data NOT Collected -->
+  <div class="card">
+    <h2><span class="section-number">4</span>Data We Do NOT Collect</h2>
+    <div class="zero-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+      The Extension makes zero outbound network requests. All blocking rules are static and bundled within the Extension.
+    </div>
+    <p>The Extension does not collect, access, store, or transmit:</p>
+    <ul>
+      <li>Personal information (name, email, address, phone number)</li>
+      <li>Browsing history or visited URLs</li>
+      <li>Page content or text on websites</li>
+      <li>Cookies or authentication tokens</li>
+      <li>Login credentials or passwords</li>
+      <li>IP addresses or geolocation data</li>
+      <li>Device identifiers or hardware fingerprints</li>
+      <li>Financial or payment information</li>
+      <li>Form input data</li>
+      <li>Any form of analytics, telemetry, or usage tracking</li>
+    </ul>
+  </div>
+
+  <!-- 5. Permissions -->
+  <div class="card">
+    <h2><span class="section-number">5</span>Permissions and Their Use</h2>
+    <table class="perm-table">
+      <tr>
+        <td>storage</td>
+        <td>Used exclusively to save user preferences (language, blocking level, badge setting), whitelisted domains, and aggregated tracker statistics locally on the device. No data from storage is ever transmitted externally.</td>
+      </tr>
+      <tr>
+        <td>alarms</td>
+        <td>Used to schedule periodic maintenance tasks: rotation of daily statistics (every 60 minutes) and cleanup of tracker logs older than 30 days (every 360 minutes). No data is sent or received through alarms.</td>
+      </tr>
+      <tr>
+        <td>declarativeNetRequest</td>
+        <td>Core functionality. Used to block network requests to known tracker domains using static rule sets bundled with the Extension. Rules are declarative and evaluated by the browser engine itself — the Extension cannot read or modify request/response content. Whitelisted domains use dynamic allow-rules with higher priority.</td>
+      </tr>
+      <tr>
+        <td>activeTab</td>
+        <td>Used to read the URL of the currently active tab only when the user clicks the Extension icon. This determines which site the user is viewing so the Extension can display site-specific tracker counts and whitelist status. No tab data is stored beyond the current session.</td>
+      </tr>
+    </table>
+    <div class="note-box">
+      The Extension does not use and does not request: <code>tabs</code>, <code>webRequest</code>, <code>webRequestBlocking</code>, <code>cookies</code>, <code>history</code>, <code>bookmarks</code>, <code>notifications</code>, or <code>host_permissions</code>. The content script uses the <code>&lt;all_urls&gt;</code> match pattern solely to scan page DOM for hidden tracking elements — this is the core detection functionality and does not involve reading or modifying visible page content.
+    </div>
+  </div>
+
+  <!-- 6. Content Script -->
+  <div class="card">
+    <h2><span class="section-number">6</span>Content Script Behavior</h2>
+    <p>The Extension injects a content script that runs at <code>document_idle</code> in the top frame only (<code>all_frames: false</code>). The content script performs read-only DOM analysis: it scans for hidden tracking elements such as 1×1 pixel images, zero-size iframes, invisible elements with external URLs, preconnect/prefetch links to tracker domains, and known fingerprinting script patterns.</p>
+    <p style="margin-top: 10px;">The content script does <strong style="color:#ef4444;">not</strong>:</p>
+    <ul>
+      <li>Modify page content or appearance</li>
+      <li>Inject scripts or styles into the page</li>
+      <li>Intercept or override browser APIs</li>
+      <li>Access cookies or local storage of the page</li>
+      <li>Read form data or user input</li>
+      <li>Communicate with any external server</li>
+    </ul>
+    <div class="note-box">Detection results are sent to the Extension's service worker via <code>chrome.runtime.sendMessage</code> for local statistics only.</div>
+  </div>
+
+  <!-- 7. Third-Party Data Sharing -->
+  <div class="card">
+    <h2><span class="section-number">7</span>Third-Party Data Sharing</h2>
+    <div class="zero-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+      None. The Extension does not share, sell, trade, rent, or otherwise transfer any user data to any third party under any circumstances.
+    </div>
+    <p>The Extension does not contain advertising, affiliate links, or sponsored content. The Extension does not communicate with any external servers, APIs, or services.</p>
+  </div>
+
+  <!-- 8. Data Retention -->
+  <div class="card">
+    <h2><span class="section-number">8</span>Data Retention and Deletion</h2>
+    <ul>
+      <li>Aggregated tracker statistics are automatically rotated every 30 days</li>
+      <li>Session logs are cleared when the associated tab is closed</li>
+      <li>Users can delete all stored data at any time through <strong style="color:#c0a0a0;">Settings › Clear All Data</strong>, which removes all preferences, statistics, whitelisted domains, and resets the Extension to its default state</li>
+      <li>Uninstalling the Extension removes all data stored in <code>chrome.storage.local</code></li>
+    </ul>
+  </div>
+
+  <!-- 9. User Rights -->
+  <div class="card">
+    <h2><span class="section-number">9</span>User Rights and Control</h2>
+    <p>Users have full control over all Extension data. You can:</p>
+    <ul>
+      <li>View all blocked tracker statistics in the dashboard</li>
+      <li>Add or remove sites from the whitelist at any time</li>
+      <li>Change blocking level between Standard and Strict</li>
+      <li>Enable or disable the Extension globally or per-site</li>
+      <li>Clear all stored data from the Settings panel</li>
+      <li>Uninstall the Extension to permanently remove all associated data</li>
+    </ul>
+    <div class="note-box">No account or authentication is required to use any feature.</div>
+  </div>
+
+  <!-- 10. Children's Privacy -->
+  <div class="card">
+    <h2><span class="section-number">10</span>Children's Privacy</h2>
+    <p>The Extension does not knowingly collect any personal information from any user, including children under the age of 13 (or the applicable age of digital consent in your jurisdiction). Since the Extension collects zero personal data from any user, no special provisions for children's data are necessary. The Extension complies with COPPA (Children's Online Privacy Protection Act) by design.</p>
+  </div>
+
+  <!-- 11. Changes -->
+  <div class="card">
+    <h2><span class="section-number">11</span>Changes to This Policy</h2>
+    <p>This Privacy Policy may be updated when new versions of the Extension are released. Any changes will be reflected in the updated "Last updated" date at the top of this policy and included with the Extension update. Continued use of the Extension after changes constitutes acceptance of the revised policy. Since the Extension collects no personal data, changes to this policy will generally relate to permissions or functionality descriptions.</p>
+  </div>
+
+  <!-- 12. Chrome Web Store Compliance -->
+  <div class="card">
+    <h2><span class="section-number">12</span>Chrome Web Store Compliance</h2>
+    <p>This Extension complies with all applicable Chrome Web Store Developer Program Policies, including:</p>
+    <div class="compliance-list">
+      <div class="compliance-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        Use of Manifest V3 with minimal required permissions
+      </div>
+      <div class="compliance-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        Single, clearly defined purpose (hidden tracker blocking)
+      </div>
+      <div class="compliance-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        No remote code execution — all code is bundled locally
+      </div>
+      <div class="compliance-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        No use of <code>eval()</code>, <code>Function()</code>, or dynamic code loading
+      </div>
+      <div class="compliance-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        Content Security Policy: <code>script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'</code>
+      </div>
+      <div class="compliance-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        Content script is read-only and does not modify web page content
+      </div>
+      <div class="compliance-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        Zero data collection and zero outbound network requests
+      </div>
+      <div class="compliance-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        All blocking rules are static and bundled (<code>declarativeNetRequest</code>)
+      </div>
+      <div class="compliance-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        No use of deprecated or restricted APIs (<code>webRequest</code>, <code>webRequestBlocking</code>)
+      </div>
+      <div class="compliance-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        The Extension certifies that it does not collect or transmit user data as defined by the Chrome Web Store data disclosure requirements
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <strong>StealthWall — Your Invisible Shield Against Web Tracking</strong><br>
+  Last updated: March 2026 &nbsp;·&nbsp; Zero data collection &nbsp;·&nbsp; 100% local &nbsp;·&nbsp; Open source
+</footer>
+
+</body>
+</html>
